@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "notes": "Design pehli mockup tasveer wala kar diya gaya hai — saaf Inter font, proper SVG icons, glow wala glass design. Auto update bhi lag gaya hai: nayi version aane par software khud bata dega.",
-  "size": 116043098,
+  "version": "1.0.2",
+  "notes": "Design compact kar diya gaya hai — boxes, text, sidebar aur title sab chhote aur sahi align, taake aam laptop screen par khoobsurat lage.",
+  "size": 116024645,
   "downloadUrl": "https://drive.google.com/uc?export=download&id=11o_TS11grUINlgyT3VQsET44yx9RkVbk"
 }

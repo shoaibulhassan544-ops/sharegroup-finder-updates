@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "notes": "Design compact kar diya gaya hai — boxes, text, sidebar aur title sab chhote aur sahi align, taake aam laptop screen par khoobsurat lage.",
-  "size": 116024645,
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=11o_TS11grUINlgyT3VQsET44yx9RkVbk&export=download&confirm=t"
+    "downloadUrl": "https://drive.usercontent.google.com/download?id=11o_TS11grUINlgyT3VQsET44yx9RkVbk&export=download&confirm=t",
+    "notes": "Design compact kar diya gaya hai \u2014 boxes, text, sidebar aur title sab chhote aur sahi align. Auto update download bhi pakka kar diya gaya hai: download rukay to khud dobara try aur wahi se aage barhta hai.",
+    "size": 116077502,
+    "version": "1.0.3"
 }

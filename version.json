@@ -1,6 +1,7 @@
 {
+    "version": "1.0.4",
+    "size": 116075281,
+    "sha256": "2775ebe3a9fc22c4314c008ac95dedf06d1c9d57c83c699595011fa697bdbb7f",
     "downloadUrl": "https://drive.usercontent.google.com/download?id=11o_TS11grUINlgyT3VQsET44yx9RkVbk&export=download&confirm=t",
-    "notes": "Design compact kar diya gaya hai \u2014 boxes, text, sidebar aur title sab chhote aur sahi align. Auto update download bhi pakka kar diya gaya hai: download rukay to khud dobara try aur wahi se aage barhta hai.",
-    "size": 116077502,
-    "version": "1.0.3"
+    "notes": "Reel/video/post ke har link ka scan theek kar diya gaya hai — share button wala link aur sirf ID bhi chalegi. Naya Group Search section: topic, country (UK/USA/Pakistan waghera), public/private aur rozana posts ke hisaab se groups dhoondo."
 }
